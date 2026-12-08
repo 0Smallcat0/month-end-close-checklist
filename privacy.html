@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Privacy Policy: Month-End Close Checklist for Jira</title><style>body{font-family:system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;max-width:720px;margin:40px auto;padding:0 20px;line-height:1.6;color:#1f2933}h1{font-size:1.8em;margin-bottom:.2em}h2{font-size:1.2em;margin-top:1.6em}a{color:#0b5cad}footer{margin-top:3em;font-size:.9em;color:#52606d}</style></head><body>
+<h1>Privacy Policy: Month-End Close Checklist for Jira</h1>
+<p>Effective date: 8 December 2026</p>
+<h2>Summary</h2>
+<p>The app stores its data only in Atlassian's Forge hosted storage for your installation. It calls no service outside Atlassian, and we keep no copy of your data on any system of our own. Data leaves Atlassian only when you connect an outside AI client over MCP.</p>
+<h2>Who we are</h2>
+<p>"Month-End Close Checklist for Jira" (the app) is an Atlassian Forge app published by OAO noir. Contact: noiroao@gmail.com</p>
+<h2>What the app stores, and where</h2>
+<p>The app stores its data in Forge SQL, the database Atlassian hosts for each installation of a Forge app (one database per installation). That data is:</p>
+<ul>
+<li>the month checklists you create: months (name and Jira project key), tasks (title, due date, order, whether a document is required, Jira issue key and ID), dependencies, supporting documents (the kind, a reference or note you enter, or, for a Jira attachment, its ID and file name; attachment contents are never copied), review and sign-off records with their comments, open items with their resolution notes, and a history of changes;</li>
+<li>if you use the variance check, the account codes, account names, amounts and thresholds you enter;</li>
+<li>Atlassian account IDs of the people named as preparer, reviewer, or as the person who took an action;</li>
+<li>the account ID of each user together with the last month that user opened;</li>
+<li>the Jira status category of each linked issue, recorded when the issue is updated.</li>
+</ul>
+<p>All of it is entered by you or provided by your Jira site. It is stored only in Atlassian's Forge hosted storage for your installation, which Atlassian hosts, not us. We keep no copy of it on any system of our own.</p>
+<h2>What the app reads from and writes to Jira</h2>
+<p>The app requests three scopes: <code>read:jira-work</code>, <code>write:jira-work</code> and <code>read:jira-user</code>. It reads projects, issues, issue status and attachment lists, and the display name of a user. Display names are read from Jira when a page or answer is shown and are not stored.</p>
+<p>All Jira reads and writes run with the permissions of the person using the app. The app creates Jira issues only when a person asks it to (starting a month, adding a task, loading the sample month, creating a variance task). Each issue it creates carries a label and an issue property that link the issue to its checklist task. The app posts a Jira comment only when a person asks the Rovo agent for a reminder comment.</p>
+<h2>What the app does not do</h2>
+<ul>
+<li>It makes no calls to any service outside Atlassian: no remote backend, no external API, no Forge LLM, no analytics.</li>
+<li>It sets no cookies of its own.</li>
+<li>It does not sell or share your data.</li>
+</ul>
+<h2>Rovo and MCP</h2>
+<p>The app provides a Rovo agent and an MCP tool set. Their read tools return checklist data (month status, missing documents, task details, next steps, account explanations) only to the Rovo chat, or to the outside AI client, that a user or site admin chooses to connect. The agent can also post the reminder comment described above. What a connected client does with the data is governed by that client's own terms and privacy policy. The app works fully without either of them.</p>
+<h2>Logs</h2>
+<p>When an operation fails, the app writes the operation name and the error, including its message and technical trace, to the Forge function log, which Atlassian hosts. Request contents are not logged. An error message can contain text a person typed, such as a task title or an open-item description, because refusal messages name the tasks they concern.</p>
+<h2>Retention and deletion</h2>
+<p>Uninstalling the app ends its access to the data. Atlassian then retains and deletes the stored data under its hosted storage data lifecycle: https://developer.atlassian.com/platform/forge/storage-reference/hosted-storage-data-lifecycle/</p>
+<p>Forge SQL is described at https://developer.atlassian.com/platform/forge/storage-reference/sql/</p>
+<p>To ask about specific data, write to noiroao@gmail.com.</p>
+<h2>Changes to this policy</h2>
+<p>If the app's handling of data changes, we will update this page and its effective date.</p>
+<h2>Contact</h2>
+<p>Questions about this policy: noiroao@gmail.com</p>
+</body></html>
